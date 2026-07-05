@@ -1,0 +1,12 @@
+{
+  "name": "claude-bridge-relay",
+  "version": "1.0.0",
+  "description": "WebSocket relay for phone-PC Claude messaging",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
